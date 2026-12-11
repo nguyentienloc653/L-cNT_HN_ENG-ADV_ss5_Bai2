@@ -1,0 +1,12 @@
+# Quy ước dự án Đặt phòng họp
+- Toàn bộ nhãn, nút bấm, ngày tháng và thông báo hiển thị bằng tiếng Việt.
+- Không dùng `alert()`, `confirm()`, `prompt()`; mọi xác nhận và lỗi hiện trực tiếp trên trang.
+- Mọi màn mới dùng đúng màu nhấn `#b3121b` và thẻ trắng viền `#e2e4e9`, không tự đặt màu nhấn khác.
+- Ngày hiển thị theo mẫu `Thứ Hai, 14/12`; khoảng giờ hiển thị dạng 24 giờ `09:00–10:00`.
+- Mọi màn tải dữ liệu phải có đủ 3 trạng thái: đang tải, báo lỗi tiếng Việt, và trạng thái trống kèm nút hành động.
+- Màn mới gắn vào thanh điều hướng đầu trang và cập nhật tiêu đề `<h1>` tương ứng khi chọn.
+- Giữ nguyên giao diện và mọi thao tác đang chạy của 3 màn cũ (`Phòng họp`, `Đặt phòng`, `Lịch của tôi`).
+- Lịch đã hủy (`cancelled_at` khác rỗng) không hiển thị trong danh sách lịch đang hoạt động.
+- Danh sách lịch luôn sắp xếp tăng dần theo ngày và giờ bắt đầu.
+- Không xóa cứng bản ghi trong bảng `bookings` và không tự ý xóa tệp `server/data.db`.
+- Giao diện hiển thị gọn, không tràn ngang ở cả desktop (1280px) và mobile (390px).
